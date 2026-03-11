@@ -1,0 +1,22 @@
+2026-02-19 11:46:18,009 INFO    MainThread:8168 [wandb_init.py:setup_run_log_directory():717] Logging user logs to h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\wandb\run-20260219_114617-zeaqxtqe\logs\debug.log
+2026-02-19 11:46:18,021 INFO    MainThread:8168 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\wandb\run-20260219_114617-zeaqxtqe\logs\debug-internal.log
+2026-02-19 11:46:18,022 INFO    MainThread:8168 [wandb_init.py:init():844] calling init triggers
+2026-02-19 11:46:18,022 INFO    MainThread:8168 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'epochs': 100, 'batch_size': 128, 'optimizer': 'adam', 'learning_rate': 0.001, 'augmentation': True, '_wandb': {}}
+2026-02-19 11:46:19,925 INFO    MainThread:8168 [wandb_init.py:init():892] starting backend
+2026-02-19 11:46:19,934 INFO    MainThread:8168 [wandb_init.py:init():895] sending inform_init request
+2026-02-19 11:46:20,058 INFO    MainThread:8168 [wandb_init.py:init():903] backend started and connected
+2026-02-19 11:46:20,091 INFO    MainThread:8168 [wandb_run.py:_label_probe_notebook():1333] probe notebook
+2026-02-19 11:46:20,209 INFO    MainThread:8168 [wandb_init.py:init():973] updated telemetry
+2026-02-19 11:46:21,373 INFO    MainThread:8168 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-19 11:46:21,981 INFO    MainThread:8168 [wandb_init.py:init():1042] starting run threads in backend
+2026-02-19 11:46:25,858 INFO    MainThread:8168 [wandb_run.py:_console_start():2524] atexit reg
+2026-02-19 11:46:25,866 INFO    MainThread:8168 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-02-19 11:46:25,869 INFO    MainThread:8168 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-02-19 11:46:25,871 INFO    MainThread:8168 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-02-19 11:46:25,875 INFO    MainThread:8168 [wandb_init.py:init():1082] run started, returning control to user process
+2026-02-19 12:02:15,216 INFO    MainThread:8168 [wandb_run.py:_finish():2291] finishing run Ironhack_cnn_project/cifar10_dataset_FantasticFour/zeaqxtqe
+2026-02-19 12:02:15,218 INFO    MainThread:8168 [wandb_run.py:_atexit_cleanup():2490] got exitcode: 0
+2026-02-19 12:02:15,221 INFO    MainThread:8168 [wandb_run.py:_restore():2472] restore
+2026-02-19 12:02:15,224 INFO    MainThread:8168 [wandb_run.py:_restore():2478] restore done
+2026-02-19 12:02:16,926 INFO    MainThread:8168 [wandb_run.py:_footer_sync_info():3868] logging synced files
