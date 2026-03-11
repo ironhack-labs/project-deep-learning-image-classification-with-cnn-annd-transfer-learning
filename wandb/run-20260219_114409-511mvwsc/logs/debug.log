@@ -1,0 +1,32 @@
+2026-02-19 11:44:10,377 INFO    MainThread:8168 [wandb_setup.py:_flush():81] Current SDK version is 0.25.0
+2026-02-19 11:44:10,401 INFO    MainThread:8168 [wandb_setup.py:_flush():81] Configure stats pid to 8168
+2026-02-19 11:44:10,403 INFO    MainThread:8168 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-02-19 11:44:10,406 INFO    MainThread:8168 [wandb_init.py:setup_run_log_directory():717] Logging user logs to h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\wandb\run-20260219_114409-511mvwsc\logs\debug.log
+2026-02-19 11:44:10,409 INFO    MainThread:8168 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\wandb\run-20260219_114409-511mvwsc\logs\debug-internal.log
+2026-02-19 11:44:10,411 INFO    MainThread:8168 [wandb_init.py:monkeypatch_ipython():636] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x000001A3AE947B60>
+2026-02-19 11:44:10,414 INFO    MainThread:8168 [wandb_init.py:init():844] calling init triggers
+2026-02-19 11:44:10,415 INFO    MainThread:8168 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'epochs': 100, 'batch_size': 128, 'optimizer': 'adam', 'learning_rate': 0.001, 'augmentation': True, '_wandb': {}}
+2026-02-19 11:44:10,418 INFO    MainThread:8168 [wandb_init.py:init():892] starting backend
+2026-02-19 11:44:15,168 INFO    MainThread:8168 [wandb_init.py:init():895] sending inform_init request
+2026-02-19 11:44:15,291 INFO    MainThread:8168 [wandb_init.py:init():903] backend started and connected
+2026-02-19 11:44:15,405 INFO    MainThread:8168 [wandb_run.py:_label_probe_notebook():1333] probe notebook
+2026-02-19 11:44:15,519 INFO    MainThread:8168 [wandb_init.py:init():973] updated telemetry
+2026-02-19 11:44:18,637 INFO    MainThread:8168 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-19 11:44:19,142 INFO    MainThread:8168 [wandb_init.py:init():1042] starting run threads in backend
+2026-02-19 11:44:23,444 INFO    MainThread:8168 [wandb_run.py:_console_start():2524] atexit reg
+2026-02-19 11:44:23,454 INFO    MainThread:8168 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-02-19 11:44:23,456 INFO    MainThread:8168 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-02-19 11:44:23,458 INFO    MainThread:8168 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-02-19 11:44:23,485 INFO    MainThread:8168 [wandb_init.py:init():1082] run started, returning control to user process
+2026-02-19 11:44:23,490 INFO    MainThread:8168 [wandb_init.py:_post_run_cell_hook():606] [no run ID] resuming backend
+2026-02-19 11:46:16,451 INFO    MainThread:8168 [jupyter.py:save_ipynb():362] [no run ID] not saving jupyter notebook
+2026-02-19 11:46:16,452 INFO    MainThread:8168 [wandb_init.py:_pre_run_cell_hook():595] [no run ID] pausing backend
+2026-02-19 11:46:18,029 INFO    MainThread:8168 [wandb_run.py:_finish():2291] finishing run suzanacracco-ironhack/cifar10_dataset_FantasticFour/511mvwsc
+2026-02-19 11:46:18,753 INFO    MainThread:8168 [jupyter.py:save_history():435] not saving jupyter history
+2026-02-19 11:46:18,754 INFO    MainThread:8168 [jupyter.py:save_ipynb():362] not saving jupyter notebook
+2026-02-19 11:46:18,755 INFO    MainThread:8168 [wandb_init.py:_jupyter_teardown():621] cleaning up jupyter logic
+2026-02-19 11:46:18,756 INFO    MainThread:8168 [wandb_run.py:_atexit_cleanup():2490] got exitcode: 0
+2026-02-19 11:46:18,759 INFO    MainThread:8168 [wandb_run.py:_restore():2472] restore
+2026-02-19 11:46:18,763 INFO    MainThread:8168 [wandb_run.py:_restore():2478] restore done
+2026-02-19 11:46:19,896 INFO    MainThread:8168 [wandb_run.py:_footer_sync_info():3868] logging synced files

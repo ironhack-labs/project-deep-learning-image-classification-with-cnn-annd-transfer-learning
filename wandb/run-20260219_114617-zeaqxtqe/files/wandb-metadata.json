@@ -1,0 +1,28 @@
+{
+  "os":  "Windows-11-10.0.26200-SP0",
+  "python":  "CPython 3.13.9",
+  "startedAt":  "2026-02-19T11:46:17.784558Z",
+  "program":  "h:\\My Drive\\IRONHACK\\WEEK_6_Deep Learning\\DAY_2\\project-deep-learning-image-classification-with-cnn-and-transfer-learning\\project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb",
+  "codePath":  "h:\\My Drive\\IRONHACK\\WEEK_6_Deep Learning\\DAY_2\\project-deep-learning-image-classification-with-cnn-and-transfer-learning\\project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb",
+  "codePathLocal":  "project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb",
+  "git":  {
+    "remote":  "https://github.com/suzanacracco-max/project-deep-learning-image-classification-with-cnn-and-transfer-learning.git",
+    "commit":  "0b3694e363bfd414648f72be242454da1fd5ab5e"
+  },
+  "email":  "suzanacracco@gmail.com",
+  "root":  "h:\\My Drive\\IRONHACK\\WEEK_6_Deep Learning\\DAY_2\\project-deep-learning-image-classification-with-cnn-and-transfer-learning",
+  "host":  "Cracco",
+  "executable":  "c:\\Users\\SuzanaSouza\\anaconda3\\python.exe",
+  "cpu_count":  4,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "107374182400",
+      "used":  "62911799296"
+    }
+  },
+  "memory":  {
+    "total":  "16844550144"
+  },
+  "writerId":  "l9ccaraebdv3erh6dsfsmgqnxxzncxe9"
+}

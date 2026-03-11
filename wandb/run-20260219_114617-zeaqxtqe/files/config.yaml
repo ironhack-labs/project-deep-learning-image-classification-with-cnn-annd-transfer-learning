@@ -1,0 +1,72 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            l9ccaraebdv3erh6dsfsmgqnxxzncxe9:
+                codePath: h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb
+                codePathLocal: project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "107374182400"
+                        used: "62911799296"
+                email: suzanacracco@gmail.com
+                executable: c:\Users\SuzanaSouza\anaconda3\python.exe
+                git:
+                    commit: 0b3694e363bfd414648f72be242454da1fd5ab5e
+                    remote: https://github.com/suzanacracco-max/project-deep-learning-image-classification-with-cnn-and-transfer-learning.git
+                host: Cracco
+                memory:
+                    total: "16844550144"
+                os: Windows-11-10.0.26200-SP0
+                program: h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning\project-deep-learning-image-classification-with-cnn-and-transfer-learning.ipynb
+                python: CPython 3.13.9
+                root: h:\My Drive\IRONHACK\WEEK_6_Deep Learning\DAY_2\project-deep-learning-image-classification-with-cnn-and-transfer-learning
+                startedAt: "2026-02-19T11:46:17.784558Z"
+                writerId: l9ccaraebdv3erh6dsfsmgqnxxzncxe9
+        m:
+            - "1": epoch/epoch
+              "6":
+                - 3
+              "7": []
+            - "2": epoch/*
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.13.9
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 7
+                - 13
+                - 16
+                - 38
+            "4": 3.13.9
+            "5": 0.25.0
+            "8":
+                - 1
+                - 3
+            "12": 0.25.0
+            "13": windows-amd64
+augmentation:
+    value: true
+batch_size:
+    value: 128
+epochs:
+    value: 100
+learning_rate:
+    value: 0.001
+optimizer:
+    value: adam
