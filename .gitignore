@@ -1,0 +1,19 @@
+# Data
+cifar-10-batches-py/
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+venv/
+dsml_clean/
+
+# Claude
+.claude/
