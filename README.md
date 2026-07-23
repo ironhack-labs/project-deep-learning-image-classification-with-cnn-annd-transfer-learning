@@ -26,11 +26,15 @@ The dataset for this task is the CIFAR-10 dataset, which consists of 60,000 32x3
     *   Train the CNN model using appropriate optimization techniques (e.g., stochastic gradient descent, Adam).
     *   Utilize techniques such as early stopping to prevent overfitting.
 4.  **Model Evaluation**
+
+--> project_CNN.ipynb
     
     *   Evaluate the trained model on a separate validation set.
     *   Compute and report metrics such as accuracy, precision, recall, and F1-score.
     *   Visualize the confusion matrix to understand model performance across different classes.
 5.  **Transfer Learning**
+
+--> Transfer_Learning_Project.ipynb
     
     *   Perform transfer learning with your chosen pre-trained models i.e., you will probably try a few and choose the best one (e.g., VGG16, Inception, ResNet trained on ImageNet)  
         *   You may find this [link](https://www.tensorflow.org/tutorials/images/transfer_learning_with_hub) helpful.
